@@ -62,5 +62,3 @@ When it is printed, so the saved data stays as it was typed.
 | 6 | Fake image | Image error | finfo, getimagesize |
 | 7 | Opened data and uploads | Forbidden | .htaccess |
 | 8 | SQL text as id | 404 JSON | filter_var |
-
-Something I would still improve: CSRF tokens, login and a real database.
