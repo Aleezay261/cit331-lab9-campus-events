@@ -64,16 +64,5 @@
         "email": "society@example.edu",
         "description": "Present your best project to a panel and get live feedback.",
         "poster": null
-    },
-    {
-        "id": 7,
-        "title": "Drama club act",
-        "category": "Social",
-        "date": "2026-12-24",
-        "place": "university",
-        "seats": 75,
-        "email": "test@example.edu",
-        "description": "",
-        "poster": null
     }
 ]

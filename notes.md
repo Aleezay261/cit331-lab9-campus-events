@@ -40,3 +40,15 @@ Choose a category from the list.
 
 5. Where should text be escaped?
 When it is printed, so the saved data stays as it was typed.
+## Task 5: delete and export
+| Address | Status | What the page shows |
+| events.php | 200 | events list |
+| delete.php | 405 | Method Not Allowed message |
+| nonexistent.php | 404 | Not Found |
+| data/events.json | 403 | Forbidden |
+| export.php | 200 | CSV downloads |
+
+1. Delete changes data, and links can be opened by accident or by crawlers.
+2. They say the file is CSV and make the browser download it.
+3. It removes folder parts, so only files in uploads can be deleted.
+4. It puts quotes around the value.
