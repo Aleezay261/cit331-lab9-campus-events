@@ -25,3 +25,18 @@ The writes could mix or one could replace the other, so data gets lost or damage
 2. Dates are YYYY-MM-DD, so text order is the same as date order.
 3. So a visitor can't put their own text or script on the page (XSS).
 4. count, array_filter, array_sum, array_column and array_count_values.
+## Task 4: add
+1. What is Post-Redirect-Get and which problem does it solve?
+After saving, the page redirects, so refreshing doesn't save the event twice.
+
+2. Which function validated the seats? What does it return for "ten"?
+filter_var. It returns false.
+
+3. How is the date validated?
+It checks it is a real Y-m-d date and that it is not in the past.
+
+4. What was the message when I changed the category value in DevTools?
+Choose a category from the list.
+
+5. Where should text be escaped?
+When it is printed, so the saved data stays as it was typed.
