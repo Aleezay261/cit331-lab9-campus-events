@@ -1,2 +1,12 @@
-# cit331-lab9-campus-events
-i'm building a Campus Events Manager, a small website in PHP where you can:  see a list of events and filter them add an event, with a poster image delete an event download the events as a CSV file view upcoming events on a "live" page
+# Campus Events Manager
+
+A PHP 8 application that stores events in a JSON file.
+
+Built for CIT331 Web Technologies, Lab 9.
+
+## How to run
+
+Put this folder inside XAMPP htdocs, start Apache and open
+http://localhost/cit331-lab9-campus-events/events.php
+
+Student: Aleezay, Roll No. 0014
