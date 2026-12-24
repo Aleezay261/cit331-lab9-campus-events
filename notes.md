@@ -1,17 +1,15 @@
-# Lab 9 notes
+## Task 2: storage
+1. What does LOCK_EX do and why does a web application need it?
+It locks the file while writing, so two requests can't write at the same time.
 
-## Task 1: arrays
-1. What does unset() leave behind in the keys of an indexed array?
-A gap. The other keys stay the same, they are not renumbered.
+2. What does loadEvents return when the file is damaged? Why not let the error show?
+An empty array. The page doesn't crash and visitors don't see details of the code.
 
-2. Why did array_filter print keys 2, 3, 4? How do I get a fresh list?
-It keeps the original keys of the matching items. array_values() gives keys from 0 again.
+3. Why is the data folder blocked with .htaccess?
+So nobody can open events.json in the browser.
 
-3. What is the PHP equivalent of JavaScript's map, filter and reduce?
-array_map, array_filter and array_reduce.
+4. What did the test page print for each row?
+6, 7, yes, 7, yes, yes, 6
 
-4. What does usort need as its second argument, and what does <=> return?
-A function that compares two items. <=> returns -1, 0 or 1.
-
-5. Why is an array of records the same shape as JSON?
-The list is like a JSON array and each record is like a JSON object.
+5. What would happen if two visitors saved at the same instant without a lock?
+The writes could mix or one could replace the other, so data gets lost or damaged.
