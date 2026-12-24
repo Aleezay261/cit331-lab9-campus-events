@@ -64,5 +64,27 @@
         "email": "society@example.edu",
         "description": "Present your best project to a panel and get live feedback.",
         "poster": null
+    },
+    {
+        "id": 7,
+        "title": "Bell",
+        "category": "Social",
+        "date": "2026-12-25",
+        "place": "uni",
+        "seats": 77,
+        "email": "society@example.edu",
+        "description": "",
+        "poster": "9355a1c03418456a.jpg"
+    },
+    {
+        "id": 8,
+        "title": "yes",
+        "category": "Social",
+        "date": "2026-12-24",
+        "place": "uni",
+        "seats": 91,
+        "email": "this@gmail.com",
+        "description": "",
+        "poster": null
     }
 ]
