@@ -86,5 +86,16 @@
         "email": "this@gmail.com",
         "description": "",
         "poster": null
+    },
+    {
+        "id": 9,
+        "title": "<img src=x onerror=alert(1)>",
+        "category": "Talk",
+        "date": "2026-12-24",
+        "place": "uni",
+        "seats": 71,
+        "email": "hi@gmail.com",
+        "description": "",
+        "poster": null
     }
 ]

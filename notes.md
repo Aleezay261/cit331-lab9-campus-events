@@ -52,3 +52,15 @@ When it is printed, so the saved data stays as it was typed.
 2. They say the file is CSV and make the browser download it.
 3. It removes folder parts, so only files in uploads can be deleted.
 4. It puts quotes around the value.
+## Task 7: attack table
+| # | What I did | What happened | Code that stopped it |
+| 1 | Script in title | Shown as text | e() |
+| 2 | Script in search | Shown as text | e() |
+| 3 | Opened delete.php | 405 | REQUEST_METHOD check |
+| 4 | Sent id=abc | Does not exist | filter_var |
+| 5 | Big image | Size error | file size check |
+| 6 | Fake image | Image error | finfo, getimagesize |
+| 7 | Opened data and uploads | Forbidden | .htaccess |
+| 8 | SQL text as id | 404 JSON | filter_var |
+
+Something I would still improve: CSRF tokens, login and a real database.
